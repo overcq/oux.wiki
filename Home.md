@@ -28,7 +28,7 @@ Wszystkie proste symbole to:
 * S - ‹zmienna›
 * T - sprawdzenie czegoś (test)
 * U - ‹znacznik stanu›
-* V - ‹niepowodzenie›
+* V - ‹nierealizacja›
 * W - wyrzucenie czegoś
 * X - ‹raport›
 * Y - ‹cykler›
@@ -110,18 +110,18 @@ albo obsłużyć go w innym ‹zadaniu›:
     {
     }
 
-## Niepowodzenia
+## Nierealizacje
 
 Dostępne jest szereg instrukcji ‹niepowodzeń›, które odpowiadają sposobowi obsługi błędów wywołań ‘uniksowych’.
 
-Instrukcją ‹niepowodzenia› otacza się instrukcję wywołania systemowego, na przykład:
+Instrukcją ‹nierealizacji› otacza się instrukcję wywołania systemowego, na przykład:
 
     VO1( read( fd, buf, count ))
     {   VO1( close(fd) ){}
         return 1;
     }
 
-W przypadku niepowodzenia (błędu) wywołania ‘uniksowego’ jest wypisywany ‹raport linii› ze standardowym opisem błędu.
+W przypadku nierealizacji (błędu) wywołania ‘uniksowego’ jest wypisywany ‹raport linii› ze standardowym opisem błędu.
 
 ## Raporty linii
 
