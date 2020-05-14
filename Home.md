@@ -1,6 +1,6 @@
-Projekt ‟oux” rozszerza składnię języka ‟C” o struktury przełączania wykonania oraz zawiera bibliotekę funkcji. W implementacji wymagane jest stosowanie ustalonego standardu nazewnictwa zmiennych i funkcji globalnych.
+Projekt OUX/C+ rozszerza składnię języka C o struktury przełączania wykonania oraz zawiera bibliotekę funkcji. W implementacji wymagane jest stosowanie ustalonego standardu nazewnictwa zmiennych i funkcji globalnych.
 
-Nazwa ‟oux” pochodzi od liter D Q U X oznaczających kolejno: ‹zadanie›, ‹obiekt›, ‹znacznik stanu›, ‹raport›.
+Nazwa OUX pochodzi od liter D Q U X oznaczających kolejno: ‹zadanie›, ‹obiekt›, ‹znacznik stanu›, ‹raport›.
 
 # Symbole
 
@@ -142,7 +142,7 @@ Po której to definicji następuje w tej samej linii dowolna liczba definicji wy
 
     G(); Gd( zmienna_liczbowa );
 
-# Programy ‟oux”
+# Programy OUX/C+
 
 Programy znajdują się i mogą być dodawane w podkatalogach katalogu “[program](https://github.com/overcq/oux/blob/master/program)”.
 
@@ -158,4 +158,4 @@ W katalogu należy utworzyć łącze do pliku “Makefile” z obecnego już pod
 
 Podczas pierwszej ‘kompilacji’ jest tworzona baza danych plików nagłówkowych potrzebnych dla każdego wywołania. Dlatego nie trzeba dodawać instrukcji `#include` dla tak znalezionych wywołań.
 
-Projekt ‟oux” jest rozwijany w systemie ‟Gentoo Linux” i sporadycznie sprawdzany w systemie ‟OpenBSD”.
+Projekt OUX/C+ jest rozwijany w systemie Gentoo Linux i sporadycznie sprawdzany w systemie OpenBSD.
