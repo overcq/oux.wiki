@@ -112,7 +112,7 @@ albo obsłużyć go w innym ‹zadaniu›:
 
 ## Nierealizacje
 
-Dostępne jest szereg instrukcji ‹niepowodzeń›, które odpowiadają sposobowi obsługi błędów wywołań ‘uniksowych’.
+Dostępne jest szereg instrukcji ‹nierealizacji›, które odpowiadają sposobowi obsługi błędów wywołań ‘uniksowych’.
 
 Instrukcją ‹nierealizacji› otacza się instrukcję wywołania systemowego, na przykład:
 
