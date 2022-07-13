@@ -64,7 +64,7 @@ Zwykle definiuje się ‹zadanie› czekające na ‹raport› i wykonujące co�
         I_D
         {   X_B( moduł, nazwa_raportu )
                 break;
-            
+
         }
         X_W( moduł, nazwa_raportu );
     }
@@ -157,5 +157,3 @@ W katalogu należy utworzyć łącze do pliku “Makefile” z obecnego już pod
 * zainstalowana dokumentacja “man” wywołań ‘uniksowych’
 
 Podczas pierwszej ‘kompilacji’ jest tworzona baza danych plików nagłówkowych potrzebnych dla każdego wywołania. Dlatego nie trzeba dodawać instrukcji `#include` dla tak znalezionych wywołań.
-
-Projekt OUX/C+ jest rozwijany w systemie Gentoo Linux i sporadycznie sprawdzany w systemie OpenBSD.
