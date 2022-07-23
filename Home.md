@@ -34,7 +34,7 @@ Wszystkie proste symbole to:
 * Y - ‹cykler›
 * Z - ‹typ› ‹zmiennej›
 
-Stosowane w składni symbole są zawarte w plikach: “[compile/E_coux_S_machine.h](https://github.com/overcq/oux/blob/master/compile/E_coux_S_machine.h)” i “[compile/E_coux_S_language.h](https://github.com/overcq/oux/blob/master/compile/E_coux_S_language.h)”.
+Stosowane w składni symbole są zawarte w plikach: “[compile/E_cplus_S_machine.h](https://github.com/overcq/oux/blob/master/compile/E_cplus_S_machine.h)” i “[compile/E_cplus_S_language.h](https://github.com/overcq/oux/blob/master/compile/E_cplus_S_language.h)”.
 
 Nazwy globalne mają format: “E_” nazwa ‹modułu› “\_” symbol “\_” nazwa, i dowolna ilość “\_” symbol “\_” nazwa.
 
@@ -44,7 +44,7 @@ System gwarantuje wykonywanie się w każdej chwili tylko jednej struktury wykon
 
 ## Moduły
 
-Na ‹moduł› składa zwykle kilka plików mających wspólny początek nazwy do znaku “\_”.
+Na ‹moduł› składa zwykle kilka plików mających wspólny początek nazwy do znaku “-”.
 
 ## Zadania
 
