@@ -52,8 +52,7 @@ Na ‹moduł› składa zwykle kilka plików mających wspólny początek nazwy 
 
     D( moduł, nazwa_zadania )
     {
-        I_D
-        {
+        O{
         }
     }
 
@@ -61,8 +60,7 @@ Zwykle definiuje się ‹zadanie› czekające na ‹raport› i wykonujące co�
 
     D( moduł, nazwa_zadania )
     {   X_M( moduł, nazwa_raportu );
-        I_D
-        {   X_B( moduł, nazwa_raportu )
+        O{  X_B( moduł, nazwa_raportu )
                 break;
 
         }
